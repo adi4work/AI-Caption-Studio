@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# Secrets
+backend/config.json
+
+# macOS
+.DS_Store
+
+# Logs
+logs/
+temp/
